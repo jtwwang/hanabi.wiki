@@ -11,3 +11,6 @@ If no card can be played and there is a card that is playable in the hands of ot
 
 ## Discard cards
 If no hint can be given, the agent discards the card that has the lowest probability of being playable. In the case of a tie, the oldest card is chosen. If the agent has all the information tokens, then it cannot discard any card and thus it plays a card. The card with highest probability is played.
+
+The image below represents the action distribution for the agent in self-play games. This visualization allows us to better compare the strategies of the different agents.
+![Action distribution of the Probabilistic Agent](http://aidavis.org/img/hanabi-repo/ProbabilisticAgent.png)
