@@ -4,7 +4,7 @@ The goal of this challenge is to create an agent that can observe 10 games of an
 # Purpose
 In a cooperative game, it is important to adjust to the policies of your teammates. Assume, for example, that there is an optimal agent that scores perfectly every time in self-play. However, let's pair the optimal agent with a naive agent that only gives color hints about *unplayable* cards. The optimal agent, who is only equipped with a policy (how to respond to certain situations), will still respond to the random hints as if they were optimal, and likely playable. Quite obviously, this is a quick way to end the game with zero points. A policy predictor is necessary to understand the partner's intention and then adapt to it.
 
-#Architecture
+## Architecture
 Our current policy predictor is a standard convolutional neural network with batch normalization and max pooling. The convolutional network is particularly effective because it takes advantage of spatial locality. Cards in a hand are encoded in bytes that are adjacent to each other, which are taken into consideration together because of the large filter.
 
 ## Performance
