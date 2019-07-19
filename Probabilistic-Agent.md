@@ -1,4 +1,3 @@
-# Probabilistic Agent
 The probabilistic agent (PA) is a heuristic-based agent that makes the choice of the move accordingly to the probability of each card in its hand. By looking at its own observations, the agent takes into consideration the cards of the other player(s), the fireworks, the discard pile and the hints received. The agent uses these information to compute the probability of each card in its hand. 
 
 Once each card in its hand is represented as a probability distribution over the possible cards, the agent computes whether is playable. In this way it obtains a single scalar number that represent the likelihood of each card to be playable. In the case of a tie between the probabilities of two cards, the oldest card is chosen. The agent consider the card with the maximum and minimum probability. Once it has these information, the agent chooses a move to take.
