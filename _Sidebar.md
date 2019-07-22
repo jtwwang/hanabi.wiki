@@ -4,6 +4,7 @@
 <ul>
 <li><a href="https://github.com/jtwwang/hanabi/wiki/Newest-Card-Agent">Newest Card Agent</a></li>
 <li><a href="https://github.com/jtwwang/hanabi/wiki/Probabilistic-Agent">Probabilistic Agent</a></li>
+<li><a href="https://github.com/jtwwang/hanabi/wiki/Rainbow-Agent">Rainbow Agent</a></li>
 <li><a href="https://github.com/jtwwang/hanabi/wiki/Second-Agent">Second Agent</a></li>
 <li><a href="https://github.com/jtwwang/hanabi/wiki/Simple-Agent">Simple Agent</a></li>
 </ul>
