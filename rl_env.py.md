@@ -28,9 +28,9 @@ Agent0's history:
 Move encoding for a 2-player game:  
 Moves are encoded in a dictionary.  
 action_type = {'PLAY', 'DISCARD', 'REVEAL_COLOR', 'REVEAL_RANK'}  
-card_index = {0, 1, 2, 3, 4} # Index of card that was played or discarded.
-color = {'B', 'G', 'R', 'W', 'Y'} # Color of card(s) that was hinted.
-rank = {0, 1, 2, 3, 4} # Rank (number) of card(s) that was hinted.
-target_offset = {1} # Specifies agent that was targeted by hint. 
-indices_affected = {0, 1, 2, 3, 4} # Positions of the hand that were affected by a hint. Can be multiple.
+card_index = {0, 1, 2, 3, 4} # Index of card that was played or discarded.  
+color = {'B', 'G', 'R', 'W', 'Y'} # Color of card(s) that was hinted.  
+rank = {0, 1, 2, 3, 4} # Rank (number) of card(s) that was hinted.  
+target_offset = {1} # Specifies agent that was targeted by hint.  
+indices_affected = {0, 1, 2, 3, 4} # Positions of the hand that were affected by a hint. Can be multiple.  
         
