@@ -9,9 +9,10 @@
 <li><a href="https://github.com/jtwwang/hanabi/wiki/Simple-Agent">Simple Agent</a></li>
 </ul>
 </li>
-<li><a href="https://github.com/jtwwang/hanabi/wiki/Environment-Insights">Hanabi Environment</a></li>
+<li><a href="https://github.com/jtwwang/hanabi/wiki/Hanabi-Environment">Hanabi Environment</a></li>
 <ul>
-<li>
+<li><a href="https://github.com/jtwwang/hanabi/wiki/Environment-Insights">Environment Insights</a></li>
+<li><a href="https://github.com/jtwwang/hanabi/wiki/Environment-Insights">rl_env.py</a></li>
 </ul>
 </li>
 <li><a href="https://github.com/jtwwang/hanabi/wiki/Policy-Predictor">Policy Predictor</a></li>
