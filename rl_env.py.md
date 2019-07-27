@@ -15,7 +15,8 @@ This class is the reinforcement learning interface to DeepMind's Hanabi environm
         observation, reward, done, info = environment.step(action)  
 
 ### Observation
-To be described. Find description in rl_env.py
+Each player's observation is a dictionary.
+Find specific keys and values in rl_env.py
 
 ### Action History
 Stored in class HanabiEnv's self.hist  
