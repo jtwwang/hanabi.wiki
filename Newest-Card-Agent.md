@@ -7,4 +7,4 @@ The Newest Card Agent operates on the following simple heuristic:
 Source: https://github.com/chikinn/hanabi/blob/master/players/newest_card_player.py
 
 # Action Distribution
-Coming Soon
+![](http://aidavis.org/img/hanabi-repo/NewestCardAgent.png)
